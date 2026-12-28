@@ -63,7 +63,7 @@ GEM
     sorbet-runtime (0.6.13798)
     tzinfo (2.0.6)
       concurrent-ruby (~> 1.0)
-    uri (1.1.2)
+    uri (1.1.4)
 
 PLATFORMS
   arm64-darwin-22
